@@ -1,0 +1,716 @@
+[
+  {
+    "codigo": "LLP-AC-001",
+    "marca": "LILIPINK",
+    "categoria": "Accion Comercial",
+    "opcion": "1",
+    "imagen": "LLP-AC-001.png"
+  },
+  {
+    "codigo": "LLP-AC-002",
+    "marca": "LILIPINK",
+    "categoria": "Accion Comercial",
+    "opcion": "2",
+    "imagen": "LLP-AC-002.png"
+  },
+  {
+    "codigo": "LLP-AC-003",
+    "marca": "LILIPINK",
+    "categoria": "Accion Comercial",
+    "opcion": "3",
+    "imagen": "LLP-AC-003.png"
+  },
+  {
+    "codigo": "LLP-AC-004",
+    "marca": "LILIPINK",
+    "categoria": "Accion Comercial",
+    "opcion": "1",
+    "imagen": "LLP-AC-004.png"
+  },
+  {
+    "codigo": "LLP-AC-005",
+    "marca": "LILIPINK",
+    "categoria": "Accion Comercial",
+    "opcion": "2",
+    "imagen": "LLP-AC-005.png"
+  },
+  {
+    "codigo": "LLP-AC-006",
+    "marca": "LILIPINK",
+    "categoria": "Accion Comercial",
+    "opcion": "3",
+    "imagen": "LLP-AC-006.png"
+  },
+  {
+    "codigo": "LLP-CP-001",
+    "marca": "LILIPINK",
+    "categoria": "Copy",
+    "opcion": "1",
+    "imagen": "LLP-CP-001.png"
+  },
+  {
+    "codigo": "LLP-CP-002",
+    "marca": "LILIPINK",
+    "categoria": "Copy",
+    "opcion": "2",
+    "imagen": "LLP-CP-002.png"
+  },
+  {
+    "codigo": "LLP-CP-003",
+    "marca": "LILIPINK",
+    "categoria": "Copy",
+    "opcion": "3",
+    "imagen": "LLP-CP-003.png"
+  },
+  {
+    "codigo": "LLP-LOG-001",
+    "marca": "LILIPINK",
+    "categoria": "Logo",
+    "opcion": "1",
+    "imagen": "LLP-LOG-001.png"
+  },
+  {
+    "codigo": "LLP-LOG-002",
+    "marca": "LILIPINK",
+    "categoria": "Logo",
+    "opcion": "2",
+    "imagen": "LLP-LOG-002.png"
+  },
+  {
+    "codigo": "LLP-LOG-003",
+    "marca": "LILIPINK",
+    "categoria": "Logo",
+    "opcion": "3",
+    "imagen": "LLP-LOG-003.png"
+  },
+  {
+    "codigo": "LLP-TXT-001",
+    "marca": "LILIPINK",
+    "categoria": "Texto",
+    "opcion": "1",
+    "imagen": "LLP-TXT-001.png"
+  },
+  {
+    "codigo": "LLP-TXT-002",
+    "marca": "LILIPINK",
+    "categoria": "Texto",
+    "opcion": "2",
+    "imagen": "LLP-TXT-002.png"
+  },
+  {
+    "codigo": "LLP-TXT-003",
+    "marca": "LILIPINK",
+    "categoria": "Texto",
+    "opcion": "3",
+    "imagen": "LLP-TXT-003.png"
+  },
+  {
+    "codigo": "LLP-II-001",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "1",
+    "imagen": "LLP-II-001.png"
+  },
+  {
+    "codigo": "LLP-II-002",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "2",
+    "imagen": "LLP-II-002.png"
+  },
+  {
+    "codigo": "LLP-II-003",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "3",
+    "imagen": "LLP-II-003.png"
+  },
+  {
+    "codigo": "LLP-II-004",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "4",
+    "imagen": "LLP-II-004.png"
+  },
+  {
+    "codigo": "LLP-II-005",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "5",
+    "imagen": "LLP-II-005.png"
+  },
+  {
+    "codigo": "LLP-II-006",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "6",
+    "imagen": "LLP-II-006.png"
+  },
+  {
+    "codigo": "LLP-II-007",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "7",
+    "imagen": "LLP-II-007.png"
+  },
+  {
+    "codigo": "LLP-II-008",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "8",
+    "imagen": "LLP-II-008.png"
+  },
+  {
+    "codigo": "LLP-II-009",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "9",
+    "imagen": "LLP-II-009.png"
+  },
+  {
+    "codigo": "LLP-II-010",
+    "marca": "LILIPINK",
+    "categoria": "Imagen Interna",
+    "opcion": "10",
+    "imagen": "LLP-II-010.png"
+  },
+  {
+    "codigo": "LLP-DIN-001",
+    "marca": "LILIPINK",
+    "categoria": "Dintel",
+    "opcion": "1",
+    "imagen": "LLP-DIN-001.png"
+  },
+  {
+    "codigo": "LLP-DIN-002",
+    "marca": "LILIPINK",
+    "categoria": "Dintel",
+    "opcion": "2",
+    "imagen": "LLP-DIN-002.png"
+  },
+  {
+    "codigo": "LLP-DIN-003",
+    "marca": "LILIPINK",
+    "categoria": "Dintel",
+    "opcion": "3",
+    "imagen": "LLP-DIN-003.png"
+  },
+  {
+    "codigo": "LLP-DIN-004",
+    "marca": "LILIPINK",
+    "categoria": "Dintel",
+    "opcion": "4",
+    "imagen": "LLP-DIN-004.png"
+  },
+  {
+    "codigo": "LLP-DIN-005",
+    "marca": "LILIPINK",
+    "categoria": "Dintel",
+    "opcion": "5",
+    "imagen": "LLP-DIN-005.png"
+  },
+  {
+    "codigo": "LLP-DIN-006",
+    "marca": "LILIPINK",
+    "categoria": "Dintel",
+    "opcion": "6",
+    "imagen": "LLP-DIN-006.png"
+  },
+  {
+    "codigo": "YOI-AC-001",
+    "marca": "YOI",
+    "categoria": "Accion Comercial",
+    "opcion": "1",
+    "imagen": "YOI-AC-001.png"
+  },
+  {
+    "codigo": "YOI-AC-002",
+    "marca": "YOI",
+    "categoria": "Accion Comercial",
+    "opcion": "2",
+    "imagen": "YOI-AC-002.png"
+  },
+  {
+    "codigo": "YOI-AC-003",
+    "marca": "YOI",
+    "categoria": "Accion Comercial",
+    "opcion": "3",
+    "imagen": "YOI-AC-003.png"
+  },
+  {
+    "codigo": "YOI-CL-001",
+    "marca": "YOI",
+    "categoria": "Clain",
+    "opcion": "1",
+    "imagen": "YOI-CL-001.png"
+  },
+  {
+    "codigo": "YOI-CL-002",
+    "marca": "YOI",
+    "categoria": "Clain",
+    "opcion": "2",
+    "imagen": "YOI-CL-002.png"
+  },
+  {
+    "codigo": "YOI-CL-003",
+    "marca": "YOI",
+    "categoria": "Clain",
+    "opcion": "3",
+    "imagen": "YOI-CL-003.png"
+  },
+  {
+    "codigo": "YOI-CP-001",
+    "marca": "YOI",
+    "categoria": "Copy",
+    "opcion": "1",
+    "imagen": "YOI-CP-001.png"
+  },
+  {
+    "codigo": "YOI-CP-002",
+    "marca": "YOI",
+    "categoria": "Copy",
+    "opcion": "2",
+    "imagen": "YOI-CP-002.png"
+  },
+  {
+    "codigo": "YOI-CP-003",
+    "marca": "YOI",
+    "categoria": "Copy",
+    "opcion": "3",
+    "imagen": "YOI-CP-003.png"
+  },
+  {
+    "codigo": "YOI-CP-004",
+    "marca": "YOI",
+    "categoria": "Copy",
+    "opcion": "4",
+    "imagen": "YOI-CP-004.png"
+  },
+  {
+    "codigo": "YOI-CP-005",
+    "marca": "YOI",
+    "categoria": "Copy",
+    "opcion": "5",
+    "imagen": "YOI-CP-005.png"
+  },
+  {
+    "codigo": "YOI-CP-006",
+    "marca": "YOI",
+    "categoria": "Copy",
+    "opcion": "6",
+    "imagen": "YOI-CP-006.png"
+  },
+  {
+    "codigo": "YOI-LOG-001",
+    "marca": "YOI",
+    "categoria": "Logo",
+    "opcion": "1",
+    "imagen": "YOI-LOG-001.png"
+  },
+  {
+    "codigo": "YOI-LOG-002",
+    "marca": "YOI",
+    "categoria": "Logo",
+    "opcion": "2",
+    "imagen": "YOI-LOG-002.png"
+  },
+  {
+    "codigo": "YOI-LOG-003",
+    "marca": "YOI",
+    "categoria": "Logo",
+    "opcion": "3",
+    "imagen": "YOI-LOG-003.png"
+  },
+  {
+    "codigo": "YOI-II-001",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "1",
+    "imagen": "YOI-II-001.png"
+  },
+  {
+    "codigo": "YOI-II-002",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "2",
+    "imagen": "YOI-II-002.png"
+  },
+  {
+    "codigo": "YOI-II-003",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "3",
+    "imagen": "YOI-II-003.png"
+  },
+  {
+    "codigo": "YOI-II-004",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "4",
+    "imagen": "YOI-II-004.png"
+  },
+  {
+    "codigo": "YOI-II-005",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "5",
+    "imagen": "YOI-II-005.png"
+  },
+  {
+    "codigo": "YOI-II-006",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "6",
+    "imagen": "YOI-II-006.png"
+  },
+  {
+    "codigo": "YOI-II-007",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "7",
+    "imagen": "YOI-II-007.png"
+  },
+  {
+    "codigo": "YOI-II-008",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "8",
+    "imagen": "YOI-II-008.png"
+  },
+  {
+    "codigo": "YOI-II-009",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "9",
+    "imagen": "YOI-II-009.png"
+  },
+  {
+    "codigo": "YOI-II-01",
+    "marca": "YOI",
+    "categoria": "Imagen Interna",
+    "opcion": "10",
+    "imagen": "YOI-II-01.png"
+  },
+  {
+    "codigo": "YAH-AC-001",
+    "marca": "YAHAD",
+    "categoria": "Accion Comercial",
+    "opcion": "1",
+    "imagen": "YAH-AC-001.png"
+  },
+  {
+    "codigo": "YAH-AC-002",
+    "marca": "YAHAD",
+    "categoria": "Accion Comercial",
+    "opcion": "2",
+    "imagen": "YAH-AC-002.png"
+  },
+  {
+    "codigo": "YAH-AC-003",
+    "marca": "YAHAD",
+    "categoria": "Accion Comercial",
+    "opcion": "3",
+    "imagen": "YAH-AC-003.png"
+  },
+  {
+    "codigo": "YAH-CL-001",
+    "marca": "YAHAD",
+    "categoria": "Clain",
+    "opcion": "1",
+    "imagen": "YAH-CL-001.png"
+  },
+  {
+    "codigo": "YAH-CL-002",
+    "marca": "YAHAD",
+    "categoria": "Clain",
+    "opcion": "2",
+    "imagen": "YAH-CL-002.png"
+  },
+  {
+    "codigo": "YAH-CL-003",
+    "marca": "YAHAD",
+    "categoria": "Clain",
+    "opcion": "3",
+    "imagen": "YAH-CL-003.png"
+  },
+  {
+    "codigo": "YAH-CP-001",
+    "marca": "YAHAD",
+    "categoria": "Copy",
+    "opcion": "1",
+    "imagen": "YAH-CP-001.png"
+  },
+  {
+    "codigo": "YAH-CP-002",
+    "marca": "YAHAD",
+    "categoria": "Copy",
+    "opcion": "2",
+    "imagen": "YAH-CP-002.png"
+  },
+  {
+    "codigo": "YAH-CP-003",
+    "marca": "YAHAD",
+    "categoria": "Copy",
+    "opcion": "3",
+    "imagen": "YAH-CP-003.png"
+  },
+  {
+    "codigo": "YAH-CP-004",
+    "marca": "YAHAD",
+    "categoria": "Copy",
+    "opcion": "4",
+    "imagen": "YAH-CP-004.png"
+  },
+  {
+    "codigo": "YAH-CP-005",
+    "marca": "YAHAD",
+    "categoria": "Copy",
+    "opcion": "5",
+    "imagen": "YAH-CP-005.png"
+  },
+  {
+    "codigo": "YAH-CP-006",
+    "marca": "YAHAD",
+    "categoria": "Copy",
+    "opcion": "5",
+    "imagen": "YAH-CP-006.png"
+  },
+  {
+    "codigo": "YAH-LOG-001",
+    "marca": "YAHAD",
+    "categoria": "Logo",
+    "opcion": "1",
+    "imagen": "YAH-LOG-001.png"
+  },
+  {
+    "codigo": "YAH-LOG-002",
+    "marca": "YAHAD",
+    "categoria": "Logo",
+    "opcion": "2",
+    "imagen": "YAH-LOG-002.png"
+  },
+  {
+    "codigo": "YAH-LOG-003",
+    "marca": "YAHAD",
+    "categoria": "Logo",
+    "opcion": "3",
+    "imagen": "YAH-LOG-003.png"
+  },
+  {
+    "codigo": "YAH-II-001",
+    "marca": "YAHAD",
+    "categoria": "Imagen Interna",
+    "opcion": "1",
+    "imagen": "YAH-II-001.png"
+  },
+  {
+    "codigo": "YAH-II-002",
+    "marca": "YAHAD",
+    "categoria": "Imagen Interna",
+    "opcion": "2",
+    "imagen": "YAH-II-002.png"
+  },
+  {
+    "codigo": "YAH-II-003",
+    "marca": "YAHAD",
+    "categoria": "Imagen Interna",
+    "opcion": "3",
+    "imagen": "YAH-II-003.png"
+  },
+  {
+    "codigo": "YAH-II-004",
+    "marca": "YAHAD",
+    "categoria": "Imagen Interna",
+    "opcion": "4",
+    "imagen": "YAH-II-004.png"
+  },
+  {
+    "codigo": "YAH-II-005",
+    "marca": "YAHAD",
+    "categoria": "Imagen Interna",
+    "opcion": "5",
+    "imagen": "YAH-II-005.png"
+  },
+  {
+    "codigo": "YAH-II-006",
+    "marca": "YAHAD",
+    "categoria": "Imagen Interna",
+    "opcion": "6",
+    "imagen": "YAH-II-006.png"
+  },
+  {
+    "codigo": "YAH-DIN-001",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "1",
+    "imagen": "YAH-DIN-001.png"
+  },
+  {
+    "codigo": "YAH-DIN-002",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "2",
+    "imagen": "YAH-DIN-002.png"
+  },
+  {
+    "codigo": "YAH-DIN-003",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "3",
+    "imagen": "YAH-DIN-003.png"
+  },
+  {
+    "codigo": "YAH-DIN-004",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "4",
+    "imagen": "YAH-DIN-004.png"
+  },
+  {
+    "codigo": "YAH-DIN-005",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "5",
+    "imagen": "YAH-DIN-005.png"
+  },
+  {
+    "codigo": "YAH-DIN-006",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "6",
+    "imagen": "YAH-DIN-006.png"
+  },
+  {
+    "codigo": "YAH-DIN-007",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "7",
+    "imagen": "YAH-DIN-007.png"
+  },
+  {
+    "codigo": "YAH-DIN-008",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "8",
+    "imagen": "YAH-DIN-008.png"
+  },
+  {
+    "codigo": "YAH-DIN-009",
+    "marca": "YAHAD",
+    "categoria": "Dintel",
+    "opcion": "9",
+    "imagen": "YAH-DIN-009.png"
+  },
+  {
+    "codigo": "LLB-AC-001",
+    "marca": "LILIBEAUTY",
+    "categoria": "Accion Comercial",
+    "opcion": "1",
+    "imagen": "LLB-AC-001.png"
+  },
+  {
+    "codigo": "LLB-AC-002",
+    "marca": "LILIBEAUTY",
+    "categoria": "Accion Comercial",
+    "opcion": "2",
+    "imagen": "LLB-AC-002.png"
+  },
+  {
+    "codigo": "LLB-CL-001",
+    "marca": "LILIBEAUTY",
+    "categoria": "Clain",
+    "opcion": "1",
+    "imagen": "LLB-CL-001.png"
+  },
+  {
+    "codigo": "LLB-CL-002",
+    "marca": "LILIBEAUTY",
+    "categoria": "Clain",
+    "opcion": "2",
+    "imagen": "LLB-CL-002.png"
+  },
+  {
+    "codigo": "LLB-CP-001",
+    "marca": "LILIBEAUTY",
+    "categoria": "Copy",
+    "opcion": "1",
+    "imagen": "LLB-CP-001.png"
+  },
+  {
+    "codigo": "LLB-CP-002",
+    "marca": "LILIBEAUTY",
+    "categoria": "Copy",
+    "opcion": "2",
+    "imagen": "LLB-CP-002.png"
+  },
+  {
+    "codigo": "LLB-LOG-001",
+    "marca": "LILIBEAUTY",
+    "categoria": "Logo",
+    "opcion": "1",
+    "imagen": "LLB-LOG-001.png"
+  },
+  {
+    "codigo": "LLB-LOG-002",
+    "marca": "LILIBEAUTY",
+    "categoria": "Logo",
+    "opcion": "1",
+    "imagen": "LLB-LOG-002.png"
+  },
+  {
+    "codigo": "LLB-TXT-001",
+    "marca": "LILIBEAUTY",
+    "categoria": "Texto",
+    "opcion": "1",
+    "imagen": "LLB-TXT-001.png"
+  },
+  {
+    "codigo": "LLB-TXT-002",
+    "marca": "LILIBEAUTY",
+    "categoria": "Texto",
+    "opcion": "2",
+    "imagen": "LLB-TXT-002.png"
+  },
+  {
+    "codigo": "LLB-II-001",
+    "marca": "LILIBEAUTY",
+    "categoria": "Interna",
+    "opcion": "1",
+    "imagen": "LLB-II-001.png"
+  },
+  {
+    "codigo": "LLB-II-002",
+    "marca": "LILIBEAUTY",
+    "categoria": "Interna",
+    "opcion": "2",
+    "imagen": "LLB-II-002.png"
+  },
+  {
+    "codigo": "LLB-II-003",
+    "marca": "LILIBEAUTY",
+    "categoria": "Interna",
+    "opcion": "3",
+    "imagen": "LLB-II-003.png"
+  },
+  {
+    "codigo": "CRP-LLP-001",
+    "marca": "CREDIPINK",
+    "categoria": "Lilipink",
+    "opcion": "1",
+    "imagen": "CRP-LLP-001.png"
+  },
+  {
+    "codigo": "CRP-YOI-002",
+    "marca": "CREDIPINK",
+    "categoria": "Yoi",
+    "opcion": "2",
+    "imagen": "CRP-YOI-002.png"
+  },
+  {
+    "codigo": "CRP-YAH-003",
+    "marca": "CREDIPINK",
+    "categoria": "Yahad",
+    "opcion": "3",
+    "imagen": "CRP-YAH-003.png"
+  }
+]

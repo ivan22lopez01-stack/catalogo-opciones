@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Catálogo Visual de Opciones | LiliPrint</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <div class="container">
+      <h1 class="logo">LILI<span>PRINT</span></h1>
+      <p class="subtitle">Catálogo de Opciones Visuales</p>
+    </div>
+  </header>
+
+  <main id="app">
+    <!-- Home / Brand Selection -->
+    <section id="home" class="view active">
+      <div class="container">
+        <h2>Elige una marca</h2>
+        <p class="lead">Selecciona la marca para ver todas las opciones visuales disponibles.</p>
+        <div id="brandGrid" class="brand-grid"></div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section id="catalog" class="view">
+      <div class="container">
+        <div class="toolbar">
+          <button id="backBtn" class="btn outline">← Volver a marcas</button>
+          <h2 id="catalogTitle">Catálogo</h2>
+          <div class="filters">
+            <input type="search" id="search" placeholder="Buscar por código o categoría...">
+            <select id="categoryFilter">
+              <option value="">Todas las categorías</option>
+            </select>
+          </div>
+        </div>
+        <div id="count" class="count"></div>
+        <div id="cards" class="cards"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detail Modal -->
+  <dialog id="detail">
+    <div class="dialog-content">
+      <button id="closeDetail" class="close-btn">&times;</button>
+      <div id="detailBody"></div>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
