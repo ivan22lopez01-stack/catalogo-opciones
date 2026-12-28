@@ -707,3 +707,11 @@
     "imagen": "YOI-LOG-003.png"
   }
 ]
+,
+{
+  "codigo": "YOI-CL-004",
+  "marca": "YOI",
+  "categoria": "Clain",
+  "opcion": "4",
+  "imagen": "YOI-CL-004.png"
+}
